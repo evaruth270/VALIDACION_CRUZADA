@@ -1,0 +1,7 @@
+método,entrenamientos,exactitud,desviación
+K-Fold (5),5,0.7049,0.0286
+K-Fold (10),10,0.7039,0.0471
+Estratificado (10),10,0.7116,0.0452
+Repetido (10x10),100,0.7105,0.0414
+Por conglomerado (10),10,0.7161,0.0378
+Dejar uno fuera (LOOCV),898,0.7094,
