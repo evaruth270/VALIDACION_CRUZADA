@@ -34,4 +34,20 @@ python src/07_modelo_final.py
 - Los resultados describen Puno en 2024 y no implican causalidad.
 
 ## Resultados
-(Completar después de ejecutar.)
+Hogares de Puno: 1123 (898 para validación cruzada y 225 para prueba).
+
+- Pobreza: 34.8 % de los hogares de la muestra y 39.9 % de las personas (ponderado).
+- Holdout repetido 100 veces: exactitud entre 0.650 y 0.778.
+- Validación cruzada (regresión logística): exactitud entre 0.704 y 0.716 según el método.
+
+| Modelo | Exactitud | F1 | AUC |
+|---|---|---|---|
+| Regresión logística | 0.712 | 0.518 | 0.763 |
+| Bosque aleatorio | 0.720 | 0.572 | 0.752 |
+| KNN (k=19) | 0.716 | 0.550 | 0.744 |
+| Árbol (profundidad 4) | 0.726 | 0.601 | 0.741 |
+| Base (mayoría) | 0.651 | 0.000 | 0.500 |
+
+## Interpretación
+La validación cruzada da una estimación más estable que una sola partición.
+En la prueba final, la regresión logística obtuvo exactitud 0.70 y AUC 0.715, pero detectó solo el 46 % de los hogares pobres. Su desempeño es moderado.
