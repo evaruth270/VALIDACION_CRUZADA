@@ -1,0 +1,6 @@
+modelo,exactitud,F1,AUC,desv_AUC
+Regresión logística,0.712,0.518,0.763,0.057
+Bosque aleatorio,0.72,0.572,0.752,0.067
+KNN (k=19),0.716,0.55,0.744,0.067
+Árbol (profundidad 4),0.726,0.601,0.741,0.051
+Base (siempre la mayoría),0.651,0.0,0.5,0.0
